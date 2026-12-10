@@ -191,7 +191,7 @@ const seed: WorkOrder[] = [
     createdAt: "2026-06-11T08:30:00.000Z", updatedAt: "2026-06-11T08:30:00.000Z",
   },
   {
-    id: "wo-12", code: "WO-2026-012", title: "Retouch Pack Shot คอลใหม่ A Day with Heart",
+    id: "wo-12", code: "WO-2026-012", title: "Retouch Pack Shot คอลเลกชันใหม่",
     description: "รีทัชแพ็คช็อต 26 ชิ้นสำหรับ PDP + Branding โชว์ยืนส์และกระเป๋า",
     priority: "high",
     requesterId: "emp-1", requester: emp("emp-1"), requesterDeptId: "dept-1", requesterDept: dept("dept-1"),
