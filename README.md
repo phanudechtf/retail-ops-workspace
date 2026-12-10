@@ -3,7 +3,7 @@
 Internal workspace demo for a fictional fashion retail company — one system for every team (office, stores, warehouse, management). Company name: **Fashion Retail (demo)**.
 เดโมระบบงานภายในองค์กรที่ทุกแผนกใช้ร่วมกัน — ข้อมูลทั้งหมดเป็นข้อมูลสมมติ
 
-**Live demo:** https://merge-company.vercel.app _(URL to be renamed)_
+**Live demo:** https://retail-ops-workspace.vercel.app
 
 > All data in this project is mock data. Company, stores, people, phone numbers, emails and coordinates are made up.
 > There is no real authentication: the login page is a mockup that goes straight to the dashboard.
