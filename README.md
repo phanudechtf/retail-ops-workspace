@@ -35,7 +35,11 @@ Internal workspace demo for a fictional fashion retail company — one system fo
 
 ## Screenshots
 
-TODO
+![Dashboard](docs/demo-dashboard.png)
+
+| Work orders by department | Operations dashboard |
+|---|---|
+| ![Work orders](docs/demo-work-orders.png) | ![Ops dashboard](docs/demo-retail.png) |
 
 ## Run locally
 
